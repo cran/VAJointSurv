@@ -1,7 +1,7 @@
 Package: VAJointSurv
 Type: Package
 Title: Variational Approximation for Joint Survival and Marker Models
-Version: 0.1.1
+Version: 0.1.2
 Authors@R: c(
   person("Benjamin", "Christoffersen", 
          email = "boennecd@gmail.com", 
@@ -34,11 +34,11 @@ VignetteBuilder: R.rsp
 SystemRequirements: C++17
 Config/testthat/edition: 3
 NeedsCompilation: yes
-Packaged: 2025-01-14 13:44:21 UTC; benjaminnon-work
-Author: Benjamin Christoffersen [cre, aut]
-    (<https://orcid.org/0000-0002-7182-1346>),
+Packaged: 2026-11-26 20:46:15 UTC; benjaminnon-work
+Author: Benjamin Christoffersen [cre, aut] (ORCID:
+    <https://orcid.org/0000-0002-7182-1346>),
   Mark Clements [aut],
   Birzhan Akynkozhayev [aut],
   Antoine Savine [cph]
 Repository: CRAN
-Date/Publication: 2025-01-15 18:10:09 UTC
+Date/Publication: 2026-11-27 15:50:02 UTC
